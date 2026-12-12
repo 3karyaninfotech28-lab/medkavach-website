@@ -24,7 +24,8 @@
     <span></span><span></span><span></span>
 </button>
      
-      <nav class="main-nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#risks">Management Risks</a><a href="#protection">Our Protection</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a><a class="nav-cta" href="#contact">Talk to an Expert</a></nav>
+      <nav class="main-nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#risks">Management Risks</a><a href="#protection">Our Protection</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+        <a href="#team">Our Team</a><a class="nav-cta" href="#contact">Talk to an Expert</a></nav>
     </div>
   </header>
 
@@ -81,6 +82,185 @@
     <section class="cta-band"><div class="container cta-inner"><div><div class="eyebrow"><span></span> HERE FOR HEALTHCARE PROFESSIONALS</div><h2>Focus on your patients.<br><em>We'll help you navigate the risks.</em></h2></div><a class="btn btn-gold" href="tel:6201850479">Call 6201850479 <span>↗</span></a></div></section>
 
     <section class="section contact-section" id="contact"><div class="container"><div class="section-heading centered"><div class="eyebrow dark"><span></span> CONTACT US</div><h2>Let's start a <em>conversation.</em></h2><p>Reach out to the MEDKAVACH team for information about professional risk support and coverage.</p></div><div class="contact-grid"><a class="contact-card" href="tel:6201850479"><span class="contact-icon">☎</span><small>PHONE / 24×7 HELPLINE</small><strong>6201850479</strong><span>Call our team</span></a><a class="contact-card" href="mailto:medkavach@gmail.com"><span class="contact-icon">✉</span><small>EMAIL</small><strong>medkavach@gmail.com</strong><span>Send an enquiry</span></a><div class="contact-card address-card"><span class="contact-icon">⌖</span><small>CORPORATE OFFICE</small><strong>New Delhi</strong><span>Room No. 1, Upper Ground Floor, B/100, Phase 2, Ayanagar, New Delhi – 110047</span></div><div class="contact-card address-card"><span class="contact-icon">⌖</span><small>REGIONAL OFFICE</small><strong>Patna</strong><span>House No. E/7, PC Colony, Kankarbagh, Patna – 800020</span></div></div></div></section>
+ 
+<!-- OUR TEAM SECTION -->
+<section class="section team-section" id="team">
+
+<style>
+.team-section {
+    background: #f7f9fc;
+    padding: 85px 0;
+}
+
+.team-section .team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.team-section .team-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e8edf4;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.team-section .team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(8,29,67,0.12);
+}
+
+.team-section .team-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #e9edf3;
+}
+
+.team-section .team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.team-section .team-card:hover .team-image img {
+    transform: scale(1.06);
+}
+
+.team-section .team-info {
+    padding: 23px 15px;
+}
+
+.team-section .team-info span {
+    color: #c99b45;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.team-section .team-info h3 {
+    color: #081d43;
+    font-size: 19px;
+    margin: 9px 0 6px;
+}
+
+.team-section .team-info p {
+    color: #697586;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+    .team-section .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 575px) {
+    .team-section {
+        padding: 55px 0;
+    }
+
+    .team-section .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+        margin-top: 30px;
+    }
+
+    .team-section .team-image {
+        height: 190px;
+    }
+
+    .team-section .team-info {
+        padding: 15px 8px;
+    }
+
+    .team-section .team-info h3 {
+        font-size: 15px;
+    }
+
+    .team-section .team-info p {
+        font-size: 12px;
+    }
+
+    .team-section .team-info span {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+}
+</style>
+
+<div class="container">
+
+    <div class="section-heading centered">
+        <div class="eyebrow dark">
+            <span></span> MEET OUR EXPERTS
+        </div>
+        <h2>Our Legal <em>Team</em></h2>
+        <p>
+            Meet our experienced legal professionals dedicated to
+            supporting and protecting healthcare professionals.
+        </p>
+    </div>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <div class="team-image">
+                <img src="assets/team-1.jpg" alt="Advocate Name 1">
+            </div>
+            <div class="team-info">
+                <span>LEGAL ADVISOR</span>
+                <h3>Advocate Name 1</h3>
+                <p>Legal Consultant</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <div class="team-image">
+                <img src="assets/team-2.jpg" alt="Advocate Name 2">
+            </div>
+            <div class="team-info">
+                <span>ADVOCATE</span>
+                <h3>Advocate Name 2</h3>
+                <p>Legal Expert</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <div class="team-image">
+                <img src="assets/team-3.jpg" alt="Advocate Name 3">
+            </div>
+            <div class="team-info">
+                <span>MEDICO-LEGAL EXPERT</span>
+                <h3>Advocate Name 3</h3>
+                <p>Legal Professional</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <div class="team-image">
+                <img src="assets/team-4.jpg" alt="Advocate Name 4">
+            </div>
+            <div class="team-info">
+                <span>LEGAL CONSULTANT</span>
+                <h3>Advocate Name 4</h3>
+                <p>Legal Advisor</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+<!-- END OUR TEAM SECTION -->
+
   </main>
   <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-emblem">M<span>+</span></span><span class="brand-copy"><strong>MEDKAVACH</strong><small>LEGAL CONSULTANT</small></span></a><p>A trusted partner for all healthcare service providers.</p><a href="tel:6201850479">24×7 Helpline: 6201850479</a></div><div class="container footer-bottom"><span>© <span id="year"></span> MEDKAVACH Legal Consultant. All rights reserved.</span><span>Indemnity Solutions · Medico-Legal Support · Insurance Advisory</span></div></footer>
   <a class="floating-call" href="tel:6201850479" aria-label="Call MEDKAVACH">☎</a>
